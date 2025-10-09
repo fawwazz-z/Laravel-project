@@ -22,6 +22,8 @@
             <x-nav-link href="/student" :active="request()->is('student')">Student</x-nav-link>
             <x-nav-link href="/guardians" :active="request()->is('guardians')">Guardians</x-nav-link>
             <x-nav-link href="/classrooms" :active="request()->is('classrooms')">Classrooms</x-nav-link>
+            <x-nav-link href="/teachers" :active="request()->is('teachers')">Teachers</x-nav-link>
+            <x-nav-link href="/subjects" :active="request()->is('subjects')">Subjects</x-nav-link>
             </div>
           </div>
         </div>
@@ -76,7 +78,8 @@
           <x-navbar-link-mobile href="/student" :active="request()->is('student')">student</x-navbar-link-mobile>
           <x-navbar-link-mobile href="/guardians" :active="request()->is('guardians')">guardians</x-navbar-link-mobile>
           <x-navbar-link-mobile href="/classrooms" :active="request()->is('classrooms')">classrooms</x-navbar-link-mobile>
-
+          <x-navbar-link-mobile href="/teachers" :active="request()->is('teachers')">teachers</x-navbar-link-mobile>
+          <x-navbar-link-mobile href="/subjects" :active="request()->is('subjects')">subjects</x-navbar-link-mobile>
       </div>
       <div class="border-t border-white/10 pt-4 pb-3">
         <div class="flex items-center px-5">
